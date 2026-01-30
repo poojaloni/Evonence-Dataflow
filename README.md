@@ -430,6 +430,3 @@ This is a learning project. Feel free to:
 
 ---
 
-**Ready to build real-time data pipelines? Let's get started!** 🚀
-
-See [IMPLEMENTATION_GUIDE.md](./IMPLEMENTATION_GUIDE.md) for detailed setup instructions.
